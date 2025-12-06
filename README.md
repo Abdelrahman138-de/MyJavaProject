@@ -1,6 +1,4 @@
 # OODB-Company-
 Company Database 
 Team Members:
-Eslam Nessem Abdelsalam
-Hossam Shehab 
-Ahmed Ibrahim 
+Abdelrahman Sameh Elsayed Ali - G2
